@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-083900-CE44-GilLiangOdetolaWeinerAntidiagonalTrafficBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $B$ be a lattice point on the antidiagonal $x+y=n$ of the square grid with corners $(0,0)$ and $(n,n)$. For a grid point $A$, let $f_B(A)$ count the paths from $(0,0)$ to $(n,n)$ that use unit east and north steps, pass through $A$, and avoid $B$. Gil, Liang, Odetola, and Weiner conjecture that for every $n\\ge496$ and every such $B$, both $(1,1)$ and $(n-1,n-1)$ maximize $f_B(A)$ over the grid points with the two path endpoints excluded.\n\nThe strict binomial bound in the last sentence of Conjecture 7.4 is the target. For every pair of natural numbers $n,a$ with $n\\ge496$, $1\\le a$, and $2a<n$, prove that\n\n$$\nR_n(a)=\\frac{n(n-2a+1)}{n-a}\\,\n\\frac{\\binom{n}{a}\\binom{n-2}{a-1}}{\\binom{2n-2}{n-1}}<1.\n$$\n\nFor $B=(a,n-a)$ in this range, Proposition 7.2 turns the bound into $f_B(1,0)<f_B(1,1)$. The grid classification, symmetries, and the paper’s diagonal and boundary cases extend the conclusion to all antidiagonal obstructions.",
+          "title": "The strict binomial bound in Gil–Liang–Odetola–Weiner Conjecture 7.4",
+          "value": "The bound supplies the comparison between the near-corner point and the strongest boundary contender uniformly for all $n\\ge496$."
+        },
+        "zh": {
+          "statement": "设 $B$ 为以 $(0,0)$ 和 $(n,n)$ 为对角顶点的正方形格网上反对角线 $x+y=n$ 的一个格点。对格点 $A$，记 $f_B(A)$ 为从 $(0,0)$ 到 $(n,n)$、每步向东或向北移动一个单位、经过 $A$ 且避开 $B$ 的格路数。Gil、Liang、Odetola 和 Weiner 猜测，对每个 $n\\ge496$ 及每个这样的 $B$，在去掉两个路径端点的格点中，$(1,1)$ 和 $(n-1,n-1)$ 都使 $f_B(A)$ 达到最大。\n\n本题采用猜想 7.4 末句的严格二项式系数界。证明对任意满足 $n\\ge496$、$1\\le a$ 和 $2a<n$ 的自然数 $n,a$，都有\n\n$$\nR_n(a)=\\frac{n(n-2a+1)}{n-a}\\,\n\\frac{\\binom{n}{a}\\binom{n-2}{a-1}}{\\binom{2n-2}{n-1}}<1.\n$$\n\n在此范围内取 $B=(a,n-a)$，由命题 7.2 可将这个严格界转化为 $f_B(1,0)<f_B(1,1)$。再结合论文中的最大值位置分类、对称性、主对角线情形和边界情形，即得到对所有反对角线障碍点的结论。",
+          "title": "Gil–Liang–Odetola–Weiner 猜想 7.4 的严格二项式系数界",
+          "value": "这个统一界解决了所有 $n\\ge496$ 时近角点与流量最大的边界候选点之间的比较。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Juan Gil",
+          "Zhenni Liang",
+          "Ayodeji Odetola",
+          "Michael Weiner"
+        ],
+        "locator": "§7, Conjecture 7.4, final sentence, printed and PDF p. 18. The ratio is defined after Proposition 7.2 on the same page.",
+        "path": "README.md",
+        "prior_credit": "Gil, Liang, Odetola, and Weiner state the strict bound in Conjecture 7.4 and report rational checks for 496 ≤ n ≤ 2000. The fixed TrureTuring declaration proves the strict bound for all n and a in the stated domain. The passage from the arithmetic bound to the lattice-path conclusion uses the paper’s grid results.",
+        "revision": "7a7d67e766232c1d49466cc201d996f30fa0ec82",
+        "sha256": "45f94de1b5f70b230946aba73ad1c7a74bf87e1b0eb31555039a214b65479165"
+      },
+      "state": "preparing",
+      "target_digest": "590e23682c1bf7704bb51b8cd25368125ba7d69b5a3129ebc8b2e46cc6134890"
+    }
+  }
 }
