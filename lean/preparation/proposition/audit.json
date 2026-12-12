@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The side length four hundred ninety-six and coordinate one are allowed. The side length four hundred ninety-seven admits coordinate two hundred forty-eight, which tests the strict doubled condition for odd side lengths.",
+      "clause": "arithmetic-domain",
+      "conclusion": "The set of coordinates specified by the three hypotheses is precisely the set in the original row maximum for each side length covered by the final sentence of Conjecture Seven point Four.",
+      "definitions": "The side length is the common coordinate of the terminal grid corner. The first coordinate identifies the obstruction on the antidiagonal, whose second coordinate is the side length minus the first.",
+      "dependencies": "The domain uses natural-number arithmetic and order. The paper’s coordinate symmetry and its central and boundary cases enter the application to all grid obstructions.",
+      "hypotheses": "The minimum side length is inclusive. The first coordinate is at least one, and its double is strictly below the side length. These comparisons give the positive interior half of each antidiagonal row.",
+      "nonvacuity": "For each permitted side length, coordinate one meets the doubled-coordinate constraint. The allowed coordinate range is bounded above by the side length, so every row has a finite nonempty domain.",
+      "quantifiers": "Lean universally quantifies over every natural side length and first coordinate. The three implications express precisely that each such pair satisfying all three bounds must meet the conclusion.",
+      "scope_and_credit": "Gil, Liang, Odetola, and Weiner give the lower side length in the conjecture on page eighteen and the open half-row in the definition of its maximum. The fixed TrureTuring result uses the same domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first admissible coordinate the second numerator binomial coefficient has lower index zero. At the closest admissible coordinate in an odd row the side length still exceeds twice that coordinate, so the prefactor retains its mathematical value.",
+      "clause": "strict-binomial-inequality",
+      "conclusion": "Lean casts the natural factors and the binomial coefficients into the rationals for the divisions and multiplication. Its comparison is strictly less than one, matching the ratio and direction in the frozen text.",
+      "definitions": "The prefactor multiplies the side length by the quantity obtained by subtracting twice the first coordinate from the side length and then adding one. It divides this product by the side length minus the first coordinate. The numerator binomial factors use the index pairs consisting of the side length and the first coordinate, and the side length minus two and the first coordinate minus one. The final binomial divisor uses twice the side length minus two and the side length minus one.",
+      "dependencies": "Mathlib natural binomial coefficients and rational operations implement the ratio. Proposition Seven point Two gives the difference between boundary and interior traffic as the positive unobstructed difference multiplied by the difference between the ratio and one.",
+      "hypotheses": "The side length bound provides the subtractions by one and two. Positivity of the first coordinate provides its subtraction by one, and the doubled-coordinate bound provides the natural subtractions involving the first coordinate in the prefactor.",
+      "nonvacuity": "The side length minus the first coordinate is positive. The central binomial divisor is positive because its lower index, the side length minus one, lies between zero and its upper index, twice the side length minus two.",
+      "quantifiers": "The strict inequality holds for every admissible pair by the preceding universal quantifier. For a fixed side length, a maximum is attained in the finite nonempty row, which makes the strict bound equivalent to the pointwise assertion.",
+      "scope_and_credit": "Gil, Liang, Odetola, and Weiner explicitly ask for the strict arithmetic bound in the closing sentence. Their checks through side length two thousand give finite evidence. The fixed TrureTuring declaration proves the bound over the full domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1b56e454f4b40d18fbd3948dba39c088c21f81611c8ceaa522332951379b3323",
+  "repository": "lean4human/L4H-20261210-083900-CE44-GilLiangOdetolaWeinerAntidiagonalTrafficBound",
+  "reviewer_operation": "site-review-w3qq0hFG6rrjYoO09NgP2OJHpnQZUTW48aO3JBTlIyk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first arXiv version defines the ratio as the obstruction correction divided by the positive unobstructed traffic difference after Proposition Seven point Two. The closing sentence of Conjecture Seven point Four on page eighteen explicitly asks for a strict bound on the row maximum for every side length starting at four hundred ninety-six. Each row is finite and contains coordinate one. A strict bound on the row maximum therefore holds exactly when every ratio in that row is strictly below one. The clauses anchor the entire natural-number domain and the strict rational formula in the frozen manuscript and Lean target. The earlier maximum-attainment sentence leaves room for ties. The strict arithmetic sentence gives the grid conclusion using the paper’s additional reductions. The authors report finite rational checks and pose the unbounded assertion as a conjecture.",
+  "source_digest": "089a9bd1a71f12fee10b4f21ba4c11ffcc4fdc8aa54f99d3099da7507eb8f2e2",
+  "target_id": "proposition"
+}
