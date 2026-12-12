@@ -24,6 +24,30 @@
           "value": "当正方形格网的边长至少为 496 时，对题设范围内的内部障碍点，这个界表明，从起点各向东、向北一步的格点严格胜过流量最大的边界候选点。"
         }
       },
+      "review": {
+        "boundary_cases": "The minimum side length and the first coordinate one are included. For an odd side length the closest coordinate below half the side length is included. A central obstruction on an even grid and the two ends of the antidiagonal are covered by separate cases in the grid discussion.",
+        "correspondence": {
+          "conclusion": "Each admissible pair has rational ratio strictly below one. The row for each side length is finite and nonempty, so the maximum is strictly below one exactly when every entry is.",
+          "correspondence": "Lean evaluates the binomial indices in the natural numbers. All subtractions in the indices and in the prefactor have nonnegative mathematical values on the declared domain. Coercions put the arithmetic divisions and the comparison in the rationals.",
+          "definitions": "The paper divides its obstruction correction by the unobstructed traffic difference. This gives the side length times the quantity obtained by subtracting twice the coordinate from the side length and then adding one, divided by the side length minus the coordinate. The remaining factors are the two numerator binomial coefficients and the central binomial divisor.",
+          "hypotheses": "Both parameters are natural numbers. The side length starts at four hundred ninety-six, the first coordinate starts at one, and twice the first coordinate is strictly below the side length.",
+          "reviewer": "site-review-w3qq0hFG6rrjYoO09NgP2OJHpnQZUTW48aO3JBTlIyk",
+          "scope": "The registered obligation is the strict arithmetic assertion in the authors’ closing sentence. The grid comparison follows from this strict inequality together with the paper’s classification, symmetries and diagonal and endpoint cases.",
+          "source_statement": "The final sentence of Conjecture Seven point Four on page eighteen of the first arXiv version asks whether the row maximum of the ratio is strictly below one for every side length at least four hundred ninety-six."
+        },
+        "dependencies": "The Lean proposition depends on Mathlib natural binomial coefficients and rational arithmetic. Proposition Seven point Two supplies the signed traffic comparison in the grid argument, with additional geometric cases supplied by the original paper.",
+        "domains": "The grid side length and the first obstruction coordinate are natural numbers. The binomial coefficients have natural indices and natural values. The coefficient product, divisions and final strict comparison are evaluated in the rationals.",
+        "evidence": {
+          "audit_sha256": "6139686f8d17cc9ecc8b6c386712fa5ed27afecddb25112613f11f910182525c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1b56e454f4b40d18fbd3948dba39c088c21f81611c8ceaa522332951379b3323"
+        },
+        "nonvacuity": "The first coordinate one is admissible for every side length at least four hundred ninety-six. Since twice the first coordinate is smaller than the side length, each row is finite. Both denominators are positive on the domain.",
+        "preparer": "site-publication-b7a8f0a964bef573b0f28360a725fb130f16a5a2",
+        "reviewer": "site-review-w3qq0hFG6rrjYoO09NgP2OJHpnQZUTW48aO3JBTlIyk",
+        "source_sha256": "089a9bd1a71f12fee10b4f21ba4c11ffcc4fdc8aa54f99d3099da7507eb8f2e2",
+        "target_digest": "590e23682c1bf7704bb51b8cd25368125ba7d69b5a3129ebc8b2e46cc6134890"
+      },
       "source": {
         "authors": [
           "Juan Gil",
@@ -37,7 +61,7 @@
         "revision": "b7a8f0a964bef573b0f28360a725fb130f16a5a2",
         "sha256": "089a9bd1a71f12fee10b4f21ba4c11ffcc4fdc8aa54f99d3099da7507eb8f2e2"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "590e23682c1bf7704bb51b8cd25368125ba7d69b5a3129ebc8b2e46cc6134890"
     }
   }
